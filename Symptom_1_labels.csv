@@ -1,0 +1,35 @@
+Symptom_1,Label
+ acidity,0
+ back_pain,1
+ bladder_discomfort,2
+ breathlessness,3
+ burning_micturition,4
+ chest_pain,5
+ chills,6
+ constipation,7
+ continuous_sneezing,8
+ cough,9
+ cramps,10
+ fatigue,11
+ headache,12
+ high_fever,13
+ indigestion,14
+ joint_pain,15
+ mood_swings,16
+ muscle_wasting,17
+ muscle_weakness,18
+ neck_pain,19
+ pain_during_bowel_movements,20
+ patches_in_throat,21
+ pus_filled_pimples,22
+ shivering,23
+ skin_rash,24
+ stiff_neck,25
+ stomach_pain,26
+ sunken_eyes,27
+ vomiting,28
+ weakness_in_limbs,29
+ weight_gain,30
+ weight_loss,31
+ yellowish_skin,32
+itching,33
