@@ -61,5 +61,5 @@ This project was developed to demonstrate the use of machine learning in healthc
 It serves as a foundation for further research, educational purposes, or real-world diagnostic systems.
 
 ## 🩺 Author
-Yeboah Enock KOjo
+Yeboah Enock Kojo
 Data Scientist & Web Developer
